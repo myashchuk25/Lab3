@@ -21,22 +21,6 @@ class ProfilePage extends StatelessWidget {
               child: IntrinsicHeight(
                 child: Column(
                   children: [
-                    // 1. Навігація
-                    Container(
-                      color: headerFooterColor,
-                      padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 10),
-                      child: const Row(
-                        children: [
-                          Icon(Icons.terrain, color: Colors.white, size: 40),
-                          Spacer(),
-                          Text(
-                            "ГОЛОВНА     ПРО НАС     ЗАБРОНЮВАТИ     КОНТАКТИ     ОСОБИСТИЙ КАБІНЕТ",
-                            style: TextStyle(color: Colors.white, fontSize: 11),
-                          ),
-                        ],
-                      ),
-                    ),
-
                     // 2. Підзаголовок
                     Container(
                       width: double.infinity,

@@ -1,11 +1,12 @@
 import 'package:flutter/material.dart';
 import 'pages/loading_screen.dart';
 import 'pages/home_page.dart';
-import 'pages/contacts.dart';
 import 'pages/about.dart';
 import 'pages/booking.dart';
+import 'pages/contacts.dart';
 import 'pages/profile.dart';
-import 'Pages/detail_page.dart';
+import 'pages/detail_page.dart';
+import 'Pages/tab_bar.dart'; 
 
 void main() {
   runApp(const MyApp());
@@ -18,14 +19,13 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      title: 'Лабораторна',
-      // home: const LoadingScreen(), 
-      // home: const HomePage(),
-      // home: const AboutUsPage(),
-      // home: const BookingPage(),
-      // home: const ContactsPage(), 
-      // home: const ProfilePage(),
-      // home: const BookingDetailPage(), 
+      title: 'HolidayTime',
+      initialRoute: '/', 
+      routes: {
+        '/': (context) => const LoadingScreen(),
+        '/main': (context) => const CustomBottomNavigationBar(),
+        '/detailPage': (context) => const BookingDetailPage(),
+      },
     );
   }
 }
