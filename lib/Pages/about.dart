@@ -12,22 +12,6 @@ class AboutUsPage extends StatelessWidget {
         width: MediaQuery.of(context).size.width,
         child: Column(
           children: [
-            // 1. Навігація
-            Container(
-              color: const Color(0xFF1E263E),
-              padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 10),
-              child: const Row(
-                children: [
-                  Icon(Icons.terrain, color: Colors.white, size: 40),
-                  Spacer(),
-                  Text(
-                    "ГОЛОВНА     ПРО НАС     ЗАБРОНЮВАТИ     КОНТАКТИ     ОСОБИСТИЙ КАБІНЕТ",
-                    style: TextStyle(color: Colors.white, fontSize: 11),
-                  ),
-                ],
-              ),
-            ),
-
             // 2. Заголовок "Про нас"
             Container(
               width: double.infinity,
